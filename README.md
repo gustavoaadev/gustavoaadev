@@ -20,33 +20,6 @@ Profissional com experiência em **análise de dados aplicada ao mercado finance
 
 ---
 
-## 📈 Projetos em Destaque
-
-### 🔹 Análise de Carteira de Crédito
-- Estudo de inadimplência, taxa de retorno e comportamento da carteira  
-- Construção de indicadores de risco  
-- Segmentação por perfil de cliente  
-
-📌 *Tecnologias:* Python, Pandas, Excel  
-
----
-
-### 🔹 Dashboard Financeiro
-- Desenvolvimento de dashboard interativo para acompanhamento de KPIs  
-- Visualização de receitas, custos e performance  
-
-📌 *Tecnologias:* Power BI, Excel  
-
----
-
-### 🔹 Automação de Processos Financeiros
-- Automatização de tarefas operacionais com Python  
-- Redução de tempo em atividades manuais  
-
-📌 *Tecnologias:* Python  
-
----
-
 ## 📊 Principais Competências
 - Análise de dados financeiros  
 - Construção de indicadores (KPIs)  
@@ -56,13 +29,13 @@ Profissional com experiência em **análise de dados aplicada ao mercado finance
 ---
 
 ## 🎯 Objetivo
-Atuar em áreas como **Análise de Dados, Crédito, Risco ou Corporate Banking**, contribuindo com soluções analíticas e visão de negócio.
+Atuar em áreas como **Análise de Dados voltados ao Mercado Financeiro**, contribuindo com soluções analíticas e visão de negócio.
 
 ---
 
 ## 📫 Contato
-- LinkedIn: https://www.linkedin.com/in/seu-link-aqui
-- Email: seuemail@email.com  
+- LinkedIn: https: www.linkedin.com/in/gustavo-alves-mf026
+- Email: gustavoaa.omg@gmail.com
 
 ---
 
