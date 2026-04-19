@@ -1,16 +1,69 @@
-## Hi there 👋
+# 📊 Gustavo | Data Analytics & Finance
 
-<!--
-**gustavoaadev/gustavoaadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional com experiência em **análise de dados aplicada ao mercado financeiro**, com foco em geração de insights, eficiência operacional e suporte à tomada de decisão.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+- Experiência em rotinas financeiras e análise de dados  
+- Interesse em **Corporate Banking, Crédito e Risco**  
+- Forte atuação com **dados, indicadores e automação**  
+- Perfil analítico, orientado a resultados e melhoria contínua  
+
+---
+
+## 🛠️ Ferramentas & Tecnologias
+- **Linguagens:** Python, SQL  
+- **Análise de Dados:** Pandas, NumPy  
+- **Visualização:** Power BI, Excel  
+- **Outros:** Git, GitHub  
+
+---
+
+## 📈 Projetos em Destaque
+
+### 🔹 Análise de Carteira de Crédito
+- Estudo de inadimplência, taxa de retorno e comportamento da carteira  
+- Construção de indicadores de risco  
+- Segmentação por perfil de cliente  
+
+📌 *Tecnologias:* Python, Pandas, Excel  
+
+---
+
+### 🔹 Dashboard Financeiro
+- Desenvolvimento de dashboard interativo para acompanhamento de KPIs  
+- Visualização de receitas, custos e performance  
+
+📌 *Tecnologias:* Power BI, Excel  
+
+---
+
+### 🔹 Automação de Processos Financeiros
+- Automatização de tarefas operacionais com Python  
+- Redução de tempo em atividades manuais  
+
+📌 *Tecnologias:* Python  
+
+---
+
+## 📊 Principais Competências
+- Análise de dados financeiros  
+- Construção de indicadores (KPIs)  
+- Modelagem e tratamento de dados  
+- Geração de insights estratégicos  
+
+---
+
+## 🎯 Objetivo
+Atuar em áreas como **Análise de Dados, Crédito, Risco ou Corporate Banking**, contribuindo com soluções analíticas e visão de negócio.
+
+---
+
+## 📫 Contato
+- LinkedIn: https://www.linkedin.com/in/seu-link-aqui
+- Email: seuemail@email.com  
+
+---
+
+⭐ *Sinta-se à vontade para explorar meus projetos!*
